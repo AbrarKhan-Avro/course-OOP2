@@ -1,0 +1,13 @@
+# Build folders
+bin/
+obj/
+Debug/
+Release/
+
+# Visual Studio stuff
+.vs/
+*.user
+*.suo
+
+# Other
+*.DS_Store
